@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/styles.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <title>Todo-list</title>
+</head>
+<body>
+    <header class="card shadow-lg"><a href="principal.html">Go home</a>
+        <div class="container">
+            <p class="text mb-5">Inicio de sesion</p>
+        </div>
+    </header><br><br>
+    <div class="container">
+        <div class="card shadow-lg">
+            <h2 class="text-xl font-bold mb-2">Todo List</h2>
+            <p class="text-light mb-3">Proyecto de un principiante en programacion</p>
+            <label for="input-tarea">Agregar nueva tarea:</label><br><br>
+            <input type="text" id="input-tarea" class="input"><br>
+            <button class="btn btn-primary" id="addtarea">Agregar tareas</button><br>
+        </div>
+        <div class="card shadow-lg mt-4">
+            <h2 class="text-xl font-bold mb-2">Tareas</h2>
+            <ul id="lista-tareas" class="list-group list-inside">
+                
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+</body>
+<script src="../src/jabascript.js"></script>
+</html>
